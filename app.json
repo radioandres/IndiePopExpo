@@ -1,0 +1,31 @@
+{
+  "expo": {
+    "name": "Indie Pop",
+    "slug": "indiepopradio",
+    "version": "1.0.0",
+    "newArchEnabled": false,
+    "orientation": "portrait",
+    "userInterfaceStyle": "automatic",
+    "icon": "./radio-logo.png",
+    "scheme": "indiepopradio",
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "uy.indiepopradio.app",
+      "buildNumber": "1",
+      "infoPlist": {
+        "UIBackgroundModes": ["audio"],
+        "ITSAppUsesNonExemptEncryption": false
+      }
+    },
+    "android": {
+      "package": "uy.indiepopradio.app",
+      "versionCode": 1,
+      "adaptiveIcon": {
+        "foregroundImage": "./radio-logo.png",
+        "backgroundColor": "#E8F0ED"
+      },
+      "permissions": ["INTERNET", "FOREGROUND_SERVICE", "FOREGROUND_SERVICE_MEDIA_PLAYBACK"]
+    },
+    "plugins": [["expo-audio", {"enableBackgroundPlayback": true, "enableBackgroundRecording": false}]]
+  }
+}
